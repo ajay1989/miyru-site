@@ -28,7 +28,7 @@ Kept in `.impeccable/` so GitHub Pages does not serve it. Mirrors the iOS app's 
 One authored moment: tap a portrait and the other drains to grey (grayscale + brightness 0.62, 0.45s), the chosen one lifts 3% inside a champagne frame, then the next pair and question fade in. Photos settle on load (scale 1.05 to 1, brightness up). Ease cubic-bezier(0.16, 1, 0.3, 1). Reduced motion: no scale, no settle, quick fades.
 
 ## Raster provenance
-- img/w-left.jpg, w-right.jpg, m-left.jpg, m-right.jpg, bio.jpg: the Miyru app's asset catalog (Unsplash License photos, listed in the app's `Resources/Licenses/PHOTO_CREDITS.md`), resized.
+- img/w-left.jpg, w-right.jpg, m-left.jpg, m-right.jpg, bio.jpg: AI-generated with Google Gemini (December 2026) from the prompts in the app repo's `claude_generated_md/AI_PORTRAIT_PROMPTS.md`, cropped above Gemini's corner mark. Fictional people; the page labels them illustrative. Originals kept outside the repo.
 - img/gem-*.png: the app's `AuraGem` view rendered with ImageRenderer, resized.
 - img/og.jpg: screenshot of this site's first viewport, 1200x630.
 - icon.png: the app icon.

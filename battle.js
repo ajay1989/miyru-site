@@ -6,12 +6,12 @@
 
   const pairs = [
     [
-      { name: "Riya", age: 22, src: "img/w-left.jpg", w: 1000, h: 1500, alt: "Riya, 22, in a dark green sari on a rooftop at night." },
-      { name: "Elena", age: 24, src: "img/w-right.jpg", w: 1040, h: 1300, alt: "Elena, 24, chin on her hand, in low green light." },
+      { name: "Riya", age: 22, src: "img/w-left.jpg", w: 832, h: 1080, alt: "Riya, 22, in an emerald silk sari on a rooftop at night." },
+      { name: "Elena", age: 24, src: "img/w-right.jpg", w: 832, h: 1080, alt: "Elena, 24, chin on her hand, in a dim green bar." },
     ],
     [
-      { name: "Luca", age: 23, src: "img/m-left.jpg", w: 540, h: 1500, alt: "Luca, 23, a hand pushed through his hair, in shadow." },
-      { name: "Malik", age: 25, src: "img/m-right.jpg", w: 540, h: 1500, alt: "Malik, 25, resting his face on his hand, in black and white." },
+      { name: "Luca", age: 23, src: "img/m-left.jpg", w: 832, h: 1080, alt: "Luca, 23, a hand pushed through his hair, in shadow." },
+      { name: "Malik", age: 25, src: "img/m-right.jpg", w: 832, h: 1080, alt: "Malik, 25, resting his cheek on his hand, in a grey knit sweater." },
     ],
   ];
   const prompts = [

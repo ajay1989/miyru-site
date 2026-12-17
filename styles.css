@@ -524,6 +524,12 @@ a.btn:active {
   gap: 4px 10px;
 }
 
+.chapter-photo .sample {
+  flex-basis: 100%;
+  font-size: 0.75rem;
+  color: rgba(245, 241, 234, 0.6);
+}
+
 .chapter-photo .bio {
   flex-basis: 100%;
   font-family: var(--serif);
