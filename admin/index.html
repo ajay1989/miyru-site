@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#121012" />
+  <title>Admin · Miyru</title>
+  <link rel="icon" href="../icon.png" />
+  <link rel="stylesheet" href="admin.css" />
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">
+      <img src="../icon.png" width="24" height="24" alt="" />
+      <span>Miyru Admin</span>
+    </div>
+    <div class="who" id="who" hidden>
+      <span id="who-email"></span>
+      <button type="button" class="ghost" id="sign-out">Sign out</button>
+    </div>
+  </header>
+
+  <main id="signed-out" class="gate" hidden>
+    <h1>Sign in</h1>
+    <p>Only accounts with admin access can open this panel.</p>
+    <button type="button" class="primary" id="sign-in">Continue with Google</button>
+    <p class="error" id="gate-error" role="alert"></p>
+  </main>
+
+  <div id="app" class="layout" hidden>
+    <nav class="tabs" aria-label="Sections">
+      <button type="button" data-tab="overview" aria-current="page">Overview</button>
+      <button type="button" data-tab="verifications">Selfie reviews <span class="count" data-count="pendingSelfies"></span></button>
+      <button type="button" data-tab="reports">Reports <span class="count" data-count="openReports"></span></button>
+      <button type="button" data-tab="photos">Flagged photos <span class="count" data-count="openPhotos"></span></button>
+      <button type="button" data-tab="messages">Messages <span class="count" data-count="newMessages"></span></button>
+      <button type="button" data-tab="feedback">Deletion feedback</button>
+      <button type="button" data-tab="users">Users</button>
+    </nav>
+    <section class="content" aria-live="polite">
+      <div class="content-head">
+        <h1 id="title">Overview</h1>
+        <button type="button" class="ghost" id="refresh">Refresh</button>
+      </div>
+      <p class="error" id="error" role="alert"></p>
+      <div id="view"></div>
+      <button type="button" class="ghost more" id="more" hidden>Load more</button>
+    </section>
+  </div>
+</body>
+</html>

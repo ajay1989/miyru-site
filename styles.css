@@ -990,3 +990,25 @@ a.btn:active {
     transition: none;
   }
 }
+
+/* Support page contact form */
+.contact-form { display: grid; gap: 8px; margin-top: 20px; max-width: 520px; }
+.contact-form label { font-size: 0.9rem; color: var(--ink-soft); margin-top: 6px; }
+.contact-form .optional { color: var(--ink-muted); }
+.contact-form input,
+.contact-form textarea {
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.contact-form textarea { resize: vertical; }
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible { outline: 2px solid var(--champagne); outline-offset: 1px; }
+.contact-form .btn { justify-self: start; margin-top: 10px; border: 0; cursor: pointer; }
+.contact-form .btn:disabled { opacity: 0.6; cursor: default; }
+.contact-form .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.form-status { min-height: 1.5em; margin: 4px 0 0; color: var(--ink-soft); }
+.form-status.is-error { color: #e07a6f; }
